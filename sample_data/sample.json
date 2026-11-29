@@ -1,0 +1,28 @@
+{
+  "depot": "HUB",
+  "vehicle_capacity": 20,
+  "k": 4,
+  "locations": [
+    {"id": "HUB", "x": 0, "y": 0},
+    {"id": "A", "x": 2, "y": 5},
+    {"id": "B", "x": 6, "y": 1},
+    {"id": "C", "x": 4, "y": 8},
+    {"id": "D", "x": 9, "y": 4},
+    {"id": "E", "x": 7, "y": 9},
+    {"id": "F", "x": 1, "y": 10},
+    {"id": "G", "x": 11, "y": 7},
+    {"id": "H", "x": 10, "y": 1}
+  ],
+  "parcels": [
+    {"id": "P1", "weight": 5, "priority": 9, "deadline": 2, "location": "A"},
+    {"id": "P2", "weight": 4, "priority": 7, "deadline": 4, "location": "B"},
+    {"id": "P3", "weight": 8, "priority": 5, "deadline": 1, "location": "C"},
+    {"id": "P4", "weight": 3, "priority": 10, "deadline": 3, "location": "D"},
+    {"id": "P5", "weight": 6, "priority": 4, "deadline": 6, "location": "E"},
+    {"id": "P6", "weight": 2, "priority": 8, "deadline": 2, "location": "F"},
+    {"id": "P7", "weight": 9, "priority": 6, "deadline": 5, "location": "G"},
+    {"id": "P8", "weight": 7, "priority": 3, "deadline": 8, "location": "H"},
+    {"id": "P9", "weight": 4, "priority": 9, "deadline": 1, "location": "A"},
+    {"id": "P10", "weight": 5, "priority": 2, "deadline": 10, "location": "B"}
+  ]
+}

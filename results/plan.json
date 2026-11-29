@@ -1,0 +1,162 @@
+{
+  "depot": "HUB",
+  "sorted_parcel_ids": [
+    "P9",
+    "P3",
+    "P1",
+    "P6",
+    "P4",
+    "P2",
+    "P7",
+    "P5",
+    "P8",
+    "P10"
+  ],
+  "trips": [
+    {
+      "trip": 1,
+      "parcels": [
+        {
+          "id": "P9",
+          "weight": 4,
+          "priority": 9,
+          "deadline": 1,
+          "location": "A"
+        },
+        {
+          "id": "P1",
+          "weight": 5,
+          "priority": 9,
+          "deadline": 2,
+          "location": "A"
+        },
+        {
+          "id": "P6",
+          "weight": 2,
+          "priority": 8,
+          "deadline": 2,
+          "location": "F"
+        },
+        {
+          "id": "P4",
+          "weight": 3,
+          "priority": 10,
+          "deadline": 3,
+          "location": "D"
+        },
+        {
+          "id": "P2",
+          "weight": 4,
+          "priority": 7,
+          "deadline": 4,
+          "location": "B"
+        }
+      ],
+      "load_kg": 18,
+      "capacity_kg": 20,
+      "priority_total": 43,
+      "stop_order": [
+        "HUB",
+        "A",
+        "F",
+        "D",
+        "B",
+        "HUB"
+      ],
+      "route_length": 30.81,
+      "full_path": [
+        "HUB",
+        "A",
+        "F",
+        "D",
+        "B",
+        "HUB"
+      ]
+    },
+    {
+      "trip": 2,
+      "parcels": [
+        {
+          "id": "P7",
+          "weight": 9,
+          "priority": 6,
+          "deadline": 5,
+          "location": "G"
+        },
+        {
+          "id": "P5",
+          "weight": 6,
+          "priority": 4,
+          "deadline": 6,
+          "location": "E"
+        },
+        {
+          "id": "P10",
+          "weight": 5,
+          "priority": 2,
+          "deadline": 10,
+          "location": "B"
+        }
+      ],
+      "load_kg": 20,
+      "capacity_kg": 20,
+      "priority_total": 12,
+      "stop_order": [
+        "HUB",
+        "B",
+        "G",
+        "E",
+        "HUB"
+      ],
+      "route_length": 30.51,
+      "full_path": [
+        "HUB",
+        "B",
+        "D",
+        "G",
+        "E",
+        "C",
+        "HUB"
+      ]
+    },
+    {
+      "trip": 3,
+      "parcels": [
+        {
+          "id": "P3",
+          "weight": 8,
+          "priority": 5,
+          "deadline": 1,
+          "location": "C"
+        },
+        {
+          "id": "P8",
+          "weight": 7,
+          "priority": 3,
+          "deadline": 8,
+          "location": "H"
+        }
+      ],
+      "load_kg": 15,
+      "capacity_kg": 20,
+      "priority_total": 8,
+      "stop_order": [
+        "HUB",
+        "C",
+        "H",
+        "HUB"
+      ],
+      "route_length": 28.592,
+      "full_path": [
+        "HUB",
+        "C",
+        "D",
+        "H",
+        "B",
+        "HUB"
+      ]
+    }
+  ],
+  "unassignable_parcel_ids": [],
+  "graph_edges": 21
+}
